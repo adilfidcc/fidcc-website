@@ -27,7 +27,7 @@
       <p class="eyebrow">Entreprendre au Maroc</p>
       <h1>Créer votre société au Maroc :<br><span>FIDCC vous accompagne.</span></h1>
       <p class="lead">Vous avez un projet au Maroc ? Nous vous aidons à le concrétiser. FIDCC vous informe, vous conseille, vous guide et vous accompagne dans la création et le développement de votre entreprise au Maroc.</p>
-      <div class="actions"><a class="btn btn-primary" href="index.html#contact">Être accompagné dans mon projet</a><a class="btn btn-secondary" href="mailto:contact@fidcc.ma">Nous contacter</a></div>
+      <div class="actions"><a class="btn btn-primary" href="#demande-devis">Demander un devis</a><a class="btn btn-secondary" href="mailto:contact@fidcc.ma">Nous contacter</a></div>
     </div><aside class="hero-card"><h2>Un accompagnement sur mesure</h2><p>Chaque projet est unique. Nous prenons le temps de comprendre vos objectifs afin de vous orienter vers une organisation adaptée à votre situation.</p></aside></div></section>
 
     <section class="section"><div class="container two-col"><div><p class="section-kicker">Votre projet</p><h2>Vous souhaitez créer une entreprise au Maroc ?</h2><p>Que vous soyez entrepreneur, dirigeant, investisseur ou société étrangère souhaitant développer une activité au Maroc, FIDCC vous aide à comprendre l’environnement marocain et à structurer votre implantation.</p><p>Nous étudions avec vous votre activité, vos objectifs et votre organisation afin d’identifier les démarches comptables, fiscales, sociales et administratives à anticiper.</p></div><div class="hero-card"><h3>Notre rôle</h3><p><strong>Vous informer.</strong> Comprendre l’environnement marocain.</p><p><strong>Vous conseiller.</strong> Examiner les choix adaptés à votre projet.</p><p><strong>Vous guider.</strong> Clarifier les étapes et formalités.</p><p><strong>Vous accompagner.</strong> Rester à vos côtés après la création.</p></div></div></section>
@@ -43,7 +43,58 @@
       <article><span>06</span><h3>Investissement au Maroc</h3><p>Information et orientation sur les démarches et dispositifs pouvant concerner votre projet.</p></article>
     </div></div></section>
 
-    <section class="section"><div class="container two-col"><div><p class="section-kicker">Depuis l’étranger</p><h2>Nous pouvons préparer votre projet avec vous</h2><p>Vous n’avez pas besoin d’attendre votre arrivée au Maroc pour commencer à préparer votre implantation. Nous pouvons organiser un premier échange à distance afin de comprendre votre projet et vous expliquer les principales étapes à prévoir.</p></div><div class="hero-card"><h3>Parlez-nous de votre projet</h3><p>Vous envisagez de créer une société ou de développer une activité au Maroc ? Présentez-nous votre projet.</p><a class="btn btn-primary" href="index.html#contact">Nous présenter mon projet</a></div></div></section>
+    <section class="section"><div class="container two-col"><div><p class="section-kicker">Depuis l’étranger</p><h2>Nous pouvons préparer votre projet avec vous</h2><p>Vous n’avez pas besoin d’attendre votre arrivée au Maroc pour commencer à préparer votre implantation. Nous pouvons organiser un premier échange à distance afin de comprendre votre projet et vous expliquer les principales étapes à prévoir.</p></div><div class="hero-card"><h3>Parlez-nous de votre projet</h3><p>Vous envisagez de créer une société ou de développer une activité au Maroc ? Présentez-nous votre projet.</p><a class="btn btn-primary" href="#demande-devis">Demander un devis</a></div></div></section>
+    <section id="demande-devis" class="section">
+      <div class="container two-col">
+        <div>
+          <h2>Demander un devis pour créer votre société</h2>
+          <p>Décrivez votre activité et indiquez vos coordonnées. FIDCC vous recontactera pour préciser votre besoin.</p>
+        </div>
+        <div class="hero-card">
+          <form id="contact-form" action="contact.php" method="post" novalidate>
+            <div class="field">
+              <label for="name">Nom complet</label>
+              <input id="name" name="name" autocomplete="name" minlength="2" maxlength="80" required>
+            </div>
+  
+            <div class="field">
+              <label for="email">Adresse électronique</label>
+              <input id="email" name="email" type="email" autocomplete="email" maxlength="120" required>
+            </div>
+  
+            <div class="field">
+              <label for="phone">Téléphone</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" minlength="6" maxlength="30" required>
+            </div>
+  
+            <div class="field">
+              <label for="message">Activité envisagée et détails du projet</label>
+              <textarea id="message" name="message" placeholder="Ex. conseil informatique à Casablanca" minlength="10" maxlength="1500" required></textarea>
+            </div>
+  
+            <div class="trap" aria-hidden="true">
+              <label for="website">Site internet</label>
+              <input id="website" name="website" tabindex="-1" autocomplete="off">
+            </div>
+  
+            <label class="consent">
+              <input name="privacy" type="checkbox" value="accepted" required>
+              <span>
+                J’accepte que FIDCC utilise ces informations pour répondre à ma demande,
+                conformément à la
+                <a href="confidentialite.html">politique de confidentialité</a>.
+              </span>
+            </label>
+  
+            <button class="btn btn-primary submit-btn" type="submit">
+              Envoyer la demande
+            </button>
+  
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
   </main>
   <footer><div class="container footer-grid"><div><img src="assets/logo-fidcc.svg?v=2" alt="FIDCC" width="220" height="72"><p>Accompagnement comptable, fiscal et social des entreprises au Maroc.</p></div><div><strong>Navigation</strong><a href="index.html">Accueil</a><a href="index.html#services">Services</a><a href="index.html#actualites">Actualités</a><a href="index.html#contact">Contact</a></div><div><strong>Informations</strong><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité</a><a href="mailto:contact@fidcc.ma">contact@fidcc.ma</a></div></div><div class="copyright">© <span id="year"></span> FIDCC. Tous droits réservés.</div></footer>
   <script src="assets/app.js" defer></script>
